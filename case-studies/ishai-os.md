@@ -4,7 +4,9 @@
 **Stack:** Python, SQLite, GitHub API, local model experiments  
 **Status:** Active development; owner-observed, bounded read-only verification, not production or general autonomy.
 
-[← Portfolio](../README.md)
+[← Portfolio](../README.md) · [Run the Python demo](../demos/reliable-execution/README.md) · [Discuss a project](https://ishai.rac-ai.com/#contact)
+
+The public Python/SQLite demo is separate from ISHAI OS. It shows how a workflow preserves an unknown outcome rather than retrying an action without evidence.
 
 ## The problem
 
